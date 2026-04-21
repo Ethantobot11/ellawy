@@ -1,0 +1,14 @@
+{
+	"name": "ellawy",
+	"url": "",
+	"license": "MIT",
+	"tags": [],
+	"description": "a joke repo",
+	"version": "1.0.0",
+	"releasenote": "",
+	"contributors": [
+		"Ali Aladandy",
+		"Ethantobot"
+	],
+	"classPath": "ellawy"
+}
